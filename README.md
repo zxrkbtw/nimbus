@@ -20,6 +20,12 @@
 Nimbus is tuned for steady frames, not just a high number. Terrain loads faster and the game stutters
 less than plain 1.8.9 with Fabric, and every new screen is tested so it doesn't cost FPS.
 
+<p align="center">
+  <img src="images/pov.png" alt="In game at night with the Nimbus HUD: FPS, ping, CPS, keystrokes, clock and a potion timer, a starry custom sky and a diamond sword in hand" width="880">
+  <br>
+  <sub>The song lyrics in the sky are blurred on purpose. They belong to the song's writers, so we don't show them here.</sub>
+</p>
+
 ## Nothing unfair in it
 
 Nimbus never changes your reach. It has no auto-clicker, no X-ray and no minimap that shows other players.
@@ -34,14 +40,14 @@ you are. Search for any mod, switch it on or off, and click it to change its set
 see-through the menu is.
 
 <p align="center">
-  <img src="images/mod-menu.png" alt="Mod menu: a searchable grid of 44 mods with on/off switches, grouped into HUD, Gameplay, Visual, Team, Chat, Performance and Bedwars" width="880">
+  <img src="images/mod-menu.png" alt="Mod menu showing the Visual category in pink: Fullbright, Time changer, Block overlay, Levelhead, Animations, Smaller sizes and more, each with an on/off switch" width="880">
 </p>
 
-Settings open beside the mods, with a live preview of every HUD mod. They're sorted into groups you can
-open and close, and each group has its own Reset. Right-click a mod to open its settings full size.
+Click a mod and its settings open beside the mods; right-click it to open them full size. Every HUD mod
+has a live preview, and the settings are sorted into groups you can open and close, each with its own Reset.
 
 <p align="center">
-  <img src="images/mod-settings.png" alt="FPS display settings open beside the mod list, with a live preview and General, Text, Box and Behaviour groups" width="880">
+  <img src="images/mod-settings.png" alt="Keystrokes settings at full size with a live preview, gap slider, style choice, pressed colour and switches" width="880">
 </p>
 
 ## Draw your own crosshair
@@ -49,7 +55,7 @@ open and close, and each group has its own Reset. Right-click a mod to open its 
 Pick a ready-made crosshair or draw your own on a 15x15 grid, then share it with friends as a code.
 
 <p align="center">
-  <img src="images/crosshair.png" alt="Crosshair editor with a pixel grid, Clear, Copy code and Paste code buttons, and colour, opacity and size controls" width="880">
+  <img src="images/crosshair.png" alt="Crosshair settings with a live preview, nine presets including Draw your own, colour choices and an opacity slider" width="880">
 </p>
 
 ## Everything in it
