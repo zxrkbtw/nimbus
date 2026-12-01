@@ -95,17 +95,19 @@ Colour, scale and move all of it in the HUD editor.
 
 ## Its own launcher
 
-One click installs and starts the game. Set your RAM, choose your game folder, add your Hypixel API key
-and read the logs. Nimbus keeps itself up to date.
+One click installs and starts the game. Set your RAM, choose your game folder and read the logs.
+Nimbus keeps itself up to date.
 
 <p align="center">
   <img src="images/launcher.png" alt="Nimbus launcher: Ready to play, with the Play and Play Hypixel buttons and a list of what's in Nimbus" width="640">
 </p>
 
-Levelhead and tab stats use the official Hypixel API. For now, they use your own free Hypixel API key,
-which you add in the launcher or the mod menu. Later, lookups will go through a small Nimbus server. It
-keeps the API key secret, saves results for hours and stays under Hypixel's limits, and the key is never
-inside the client. You can turn these features off at any time.
+Levelhead and tab stats use the official Hypixel API. Once Nimbus launches, they work with our own API
+key, so you don't need one. Lookups go through a small Nimbus server that keeps the key secret, saves
+results for hours and stays under Hypixel's limits. The key is never inside the client.
+
+If you want, you can still use your own free Hypixel API key. Add it in the launcher or the mod menu.
+You can turn these features off at any time.
 
 ## Get Nimbus
 
